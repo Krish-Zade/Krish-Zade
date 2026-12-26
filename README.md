@@ -13,7 +13,7 @@
 <h1 align="center">💻 Languages and Tools</h1>
 
 <p align="center">
-<img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,js,mysql,spring,springboot,git,github" />
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,js,mysql,spring,git,github" />
 </p>
 # 📊 GitHub Stats:
 
