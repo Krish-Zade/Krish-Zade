@@ -21,7 +21,7 @@
 - 🚀 Interested in Software Development and Problem Solving.
 
 ---
-<h2 align="center"> 🌐 Socials:</h2>
+## 🌐 Socials:
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/krish_30_05_/?__pwa=1#) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/krish-zade) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:krishzade16@gmail.com) 
 
