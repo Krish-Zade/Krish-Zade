@@ -23,9 +23,22 @@
 ![](https://streak-stats.demolab.com/?user=Krish-Zade&theme=blue-green&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Krish-Zade&theme=blue-green&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
+<h1></h1>
 <p align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </p>
+<h1></h1>
+<h1>💻 My Projects:</h1>
 
+<div align="center">
 
+<a href="https://github.com/ajaychopade07?tab=repositories">
+</br>
+<img src="https://img.shields.io/badge/Explore%20All%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
+
+</a>
+
+</div>
+</br>
+Check out my repositories to explore my development projects and coding journey.
 </div>
