@@ -19,7 +19,7 @@
 
 <h1>📊 GitHub Stats:</h1>
 
-![](https://github-readme-stats.shion.dev/api?username=Krish-Zade&theme=blue-green&hide_border=true&include_all_commits=false&count_private=false)<br/>
+
 ![](https://streak-stats.demolab.com/?user=Krish-Zade&theme=blue-green&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Krish-Zade&theme=blue-green&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
