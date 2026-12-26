@@ -7,6 +7,7 @@
   </p>
 
 ## 🌐 Socials:
+
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/krish_30_05_/?__pwa=1#) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://http://linkedin.com/in/krish-zadeutm_source=share_via&utm_content=profile&utm_medium=member_android) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:krishzade16@gmail.com) 
 
 <h1 align="center">💻 Languages and Tools</h1>
@@ -15,6 +16,7 @@
 <img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,js,mysql,spring,springboot,git,github" />
 </p>
 # 📊 GitHub Stats:
+
 ![](https://github-readme-stats.shion.dev/api?username=Krish-Zade&theme=blue-green&hide_border=true&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Krish-Zade&theme=blue-green&hide_border=true)<br/>
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Krish-Zade&theme=blue-green&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
@@ -23,7 +25,3 @@
 
 
 </div>
-
-</div>
-
----
