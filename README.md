@@ -1,7 +1,7 @@
 <div align="center">
 
 # I'm Krish Zade 😎
-💻 Computer Science & Engineering Student | Aspiring Java Backend Developer passionate about building applications, solving problems, and exploring new technologies.
+💻 Computer Science & Engineering Student | Aspiring Java Full Stack Developer | Passionate about Software Development and Problem Solving.
  <p>
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Java+Full+Stack+Developer;Passionate+Programmer;Always+Learning+New+Things" />
   </p>
