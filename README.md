@@ -24,7 +24,7 @@
 
 <h2>🌐 Connect With Me</h2>
 
-<p align="left">
+<p align="center">
 <a href="mailto:krishzade16@gmail.com">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white&labelColor=EA4335"/>
 </a>
@@ -43,7 +43,7 @@
 <h2>💻 Languages and Tools</h2>
 
 <p align="left">
-<img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,js,mysql,spring,springboot,git,github" />
+<img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,js,mysql,spring,spring boot,git,github" />
 </p>
 
 ---
@@ -52,9 +52,9 @@
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=krishzade16-ai&show_icons=true&theme=tokyonight" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Krish-Zade&show_icons=true&theme=tokyonight" height="180"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=krishzade16-ai&layout=compact&theme=tokyonight" height="180"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krish-Zade&layout=compact&theme=tokyonight" height="180"/>
 
 </div>
 
@@ -64,7 +64,7 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=krishzade16-ai&theme=tokyonight" />
+<img src="https://streak-stats.demolab.com?user=Krish-Zade&theme=tokyonight" />
 
 </div>
 
@@ -74,6 +74,6 @@
 
 ### 💡 "Code. Learn. Build. Repeat."
 
-<img src="https://komarev.com/ghpvc/?username=krishzade16-ai&label=Profile%20Views&color=blue&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=Krish-Zade&label=Profile%20Views&color=blue&style=flat" />
 
 </div>
