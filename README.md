@@ -21,7 +21,7 @@
 - 🚀 Interested in Software Development and Problem Solving.
 
 ---
-## 🌐 Socials:
+<h2 align="center"> 🌐 Socials:</h2>
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://www.instagram.com/krish_30_05_/?__pwa=1#) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](www.linkedin.com/in/krish-zade) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:krishzade16@gmail.com) 
 
@@ -51,16 +51,12 @@
 
 <div align="center">
 
-<img src="https://streak-stats.demolab.com?user=Krish-Zade&theme=tokyonight" />
+![](https://github-readme-stats.shion.dev/api?username=Krish-Zade&theme=blue-green&hide_border=true&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Krish-Zade&theme=blue-green&hide_border=true)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Krish-Zade&theme=blue-green&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
 
 </div>
 
 ---
 
-<div align="center">
 
-### 💡 "Code. Learn. Build. Repeat."
-
-<img src="https://komarev.com/ghpvc/?username=Krish-Zade&label=Profile%20Views&color=blue&style=flat" />
-
-</div>
