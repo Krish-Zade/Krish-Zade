@@ -27,7 +27,7 @@
 
 ---
 
-<h2>💻 Languages and Tools</h2>
+<h2 align="center">💻 Languages and Tools</h2>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,js,mysql,spring,git,github" />
@@ -35,7 +35,7 @@
 
 ---
 
-<h2>📊 GitHub Statistics</h2>
+<h2 align="center">📊 GitHub Statistics</h2>
 
 <div align="center">
 
@@ -47,7 +47,7 @@
 
 ---
 
-<h2>🔥 GitHub Streak</h2>
+<h2 align="center">🔥 GitHub Streak</h2>
 
 <div align="center">
 
