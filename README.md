@@ -32,7 +32,7 @@
 
 <div align="center">
 
-<a href="https://github.com/ajaychopade07?tab=repositories">
+<a href="https://github.com/Krish-Zade?tab=repositories">
 </br>
 <img src="https://img.shields.io/badge/Explore%20All%20My%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" />
 
