@@ -1,16 +1,26 @@
-## Hi there 👋
+# Hi 👋, I'm Krish Zade
 
-<!--
-**Krish-Zade/Krish-Zade** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 B.Tech Computer Science Engineering Student at KDK College of Engineering, Nagpur.
 
-Here are some ideas to get you started:
+💻 Aspiring Java Full Stack Developer.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+- 🎓 Completed Diploma in Computer Technology.
+- 🌱 Currently learning Java, DSA and Full Stack Development.
+- 💡 Interested in Software Development and Problem Solving.
+- 🎯 Preparing for Software Developer placements.
+
+### 🛠️ Tech Stack
+- **Languages:** Java, Python, C, C++
+- **Frontend:** HTML, CSS, JavaScript
+- **Backend:** Java, Spring Boot
+- **Tools:** Git, GitHub, VS Code
+
+### 📂 Projects
+- Smart Study AI
+- AI-Powered Nutrition Agent
+
+### 🔗 Connect With Me
+- LinkedIn: [Add your LinkedIn URL](#)
+- GitHub: [krishzade16-ai](https://github.com/krishzade16-ai)
+
