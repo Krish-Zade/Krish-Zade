@@ -19,7 +19,7 @@
 <div align="center">
   <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
 </div>
-### **📊 GitHub Stats:**
+<h1>📊 GitHub Stats:</h1>
 
 ![](https://github-readme-stats.shion.dev/api?username=Krish-Zade&theme=blue-green&hide_border=true&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Krish-Zade&theme=blue-green&hide_border=true)<br/>
