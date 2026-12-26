@@ -16,12 +16,8 @@
 - **Backend:** Java, Spring Boot
 - **Tools:** Git, GitHub, VS Code
 
-### 📂 Projects
-- Smart Study AI
-- AI-Powered Nutrition Agent
-
 ### 🔗 Connect With Me
-<p align="left">
+<p align="center">
 <a href="mailto:krishzade16@gmail.com">
 <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white"/>
 </a>
