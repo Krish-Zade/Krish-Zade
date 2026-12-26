@@ -27,7 +27,7 @@
 
 ---
 
-<h2 align="center">💻 Languages and Tools</h2>
+<h1 align="center">💻 Languages and Tools</h1>
 
 <p align="center">
 <img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,js,mysql,spring,git,github" />
@@ -35,25 +35,18 @@
 
 ---
 
-<h2 align="center">📊 GitHub Statistics</h2>
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Krish-Zade&show_icons=true&theme=tokyonight" height="180"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Krish-Zade&layout=compact&theme=tokyonight" height="180"/>
-
-</div>
 
 ---
 
-<h2 align="center">🔥 GitHub Streak</h2>
+<h1 align="center">🔥 GitHub Streak</h1>
 
 <div align="center">
 
-![](https://github-readme-stats.shion.dev/api?username=Krish-Zade&theme=blue-green&hide_border=true&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=Krish-Zade&theme=blue-green&hide_border=true)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Krish-Zade&theme=blue-green&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+<div align="center">
+
+<img src="https://streak-stats.demolab.com?user=Krish-Zade&theme=tokyonight&hide_border=true" />
+
+</div>
 
 </div>
 
