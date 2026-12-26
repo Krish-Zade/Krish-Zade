@@ -38,7 +38,6 @@
 ---
 
 
----
 
 <h1 align="center">🔥 GitHub Streak</h1>
 
