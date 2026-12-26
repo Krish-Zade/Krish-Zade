@@ -15,7 +15,11 @@
 <p align="center">
 <img src="https://skillicons.dev/icons?i=java,python,c,cpp,html,css,js,mysql,spring,git,github" />
 </p>
-# 📊 GitHub Stats:
+
+<div align="center">
+  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+</div>
+### **📊 GitHub Stats:**
 
 ![](https://github-readme-stats.shion.dev/api?username=Krish-Zade&theme=blue-green&hide_border=true&include_all_commits=false&count_private=false)<br/>
 ![](https://streak-stats.demolab.com/?user=Krish-Zade&theme=blue-green&hide_border=true)<br/>
