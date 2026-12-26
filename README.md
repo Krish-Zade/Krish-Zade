@@ -21,6 +21,6 @@
 - AI-Powered Nutrition Agent
 
 ### 🔗 Connect With Me
-- LinkedIn: [Add your LinkedIn URL](#)
-- GitHub: [krishzade16-ai](https://github.com/krishzade16-ai)
+- LinkedIn: [www.linkedin.com/in/krish-zade](#)
+
 
