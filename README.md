@@ -40,5 +40,5 @@
 
 </div>
 </br>
-Check out my repositories to explore my development projects and coding journey.
+Check out my repositories to explore my developed projects and coding journey.
 </div>
