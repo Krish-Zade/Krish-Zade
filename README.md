@@ -21,10 +21,9 @@
 <h1>📊 GitHub Stats:</h1>
 
 
+![GitHub Streak](https://streak-stats.demolab.com?user=Krish-Zade&theme=blue-green&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)
 
-![](https://streak-stats.demolab.com/?user=Krish-Zade&theme=blue-green&hide_border=true&timezone=Asia%2FKolkata)
-<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=Krish-Zade&theme=blue-green&hide_border=true&include_all_commits=false&count_private=false&layout=compact)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Krish-Zade&theme=blue-green&hide_border=true&layout=compact&langs_count=6)
 
 <h1></h1>
 <p align="center">
