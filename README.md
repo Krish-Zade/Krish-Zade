@@ -20,7 +20,7 @@
 
 <h1>📊 GitHub Stats:</h1>
 
-
+![GitHub Streak](https://streak-stats.demolab.com?user=Krish-Zade&theme=blue-green&hide_border=true&date_format=M%20j%5B%2C%20Y%5D)
 
 
 <br/>
